@@ -1,0 +1,6 @@
+{
+  "name": "Google Calendar Countdown Widget",
+  "description": "A clean, persistent countdown widget synchronized with your Google Calendar, enabling easy extension of active events directly from your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
